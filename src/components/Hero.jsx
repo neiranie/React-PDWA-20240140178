@@ -58,14 +58,11 @@ export default function Hero() {
             <div className="relative w-64 h-64 md:w-80 md:h-80">
               <div className="absolute inset-0 rounded-full bg-gradient-to-br from-purple-800/30 to-rose-800/20 blur-3xl animate-pulse-slow" />
               <div className="relative glass rounded-full w-full h-full flex items-center justify-center border border-[#c9b8e8]/10 overflow-hidden">
-                <div className="w-full h-full bg-gradient-to-br from-purple-950/60 via-violet-900/30 to-rose-950/40 flex items-center justify-center">
-                  <svg viewBox="0 0 200 220" className="w-44 h-44 opacity-60" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <ellipse cx="100" cy="72" rx="32" ry="36" fill="rgba(212,191,234,0.3)" />
-                    <path d="M40 200 Q100 140 160 200" fill="rgba(139,92,246,0.25)" />
-                    <path d="M60 200 Q100 150 140 200" fill="rgba(212,191,234,0.18)" />
-                    <circle cx="100" cy="72" r="36" stroke="rgba(240,214,214,0.12)" strokeWidth="1" />
-                  </svg>
-                </div>
+                <img
+                  src="/columbina.jpg"
+                  alt="Profile"
+                  className="w-full h-full object-cover object-top"
+                />
               </div>
               <div className="absolute -top-2 -right-4 glass-violet rounded-lg px-3 py-2 animate-float">
                 <span className="font-cinzel text-[#d4bfea] text-xs tracking-wider">React</span>
