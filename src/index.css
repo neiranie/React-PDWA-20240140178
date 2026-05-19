@@ -1,0 +1,168 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Cormorant Garamond', serif;
+  background: #09070f;
+  color: #d4cce0;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #09070f;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.4);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(232, 121, 160, 0.5);
+}
+
+@layer components {
+  .glass {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(212, 204, 224, 0.08);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  }
+
+  .glass-violet {
+    background: rgba(139, 92, 246, 0.06);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(139, 92, 246, 0.15);
+    box-shadow: 0 8px 32px rgba(139, 92, 246, 0.08);
+  }
+
+  .glass-rose {
+    background: rgba(232, 121, 160, 0.05);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(232, 121, 160, 0.12);
+  }
+
+  .glass-hover {
+    transition: all 0.4s ease;
+  }
+
+  .glass-hover:hover {
+    background: rgba(139, 92, 246, 0.08);
+    border-color: rgba(139, 92, 246, 0.25);
+    box-shadow: 0 12px 48px rgba(139, 92, 246, 0.15);
+    transform: translateY(-4px);
+  }
+
+  .text-gradient {
+    background: linear-gradient(135deg, #e8c4c4, #c4afd8, #e879a0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-violet {
+    background: linear-gradient(135deg, #c4afd8, #8b5cf6, #e8c4c4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.7), rgba(232, 121, 160, 0.5));
+    color: #f0e8f0;
+    padding: 0.7rem 2rem;
+    border-radius: 0.25rem;
+    font-family: 'Cinzel', serif;
+    font-weight: 500;
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    transition: all 0.4s ease;
+    border: 1px solid rgba(196, 175, 216, 0.25);
+    box-shadow: 0 4px 24px rgba(139, 92, 246, 0.25);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 36px rgba(139, 92, 246, 0.4);
+    background: linear-gradient(135deg, rgba(139, 92, 246, 0.85), rgba(232, 121, 160, 0.65));
+  }
+
+  .btn-outline {
+    background: transparent;
+    color: #c4afd8;
+    padding: 0.7rem 2rem;
+    border-radius: 0.25rem;
+    font-family: 'Cinzel', serif;
+    font-weight: 500;
+    font-size: 0.8rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    transition: all 0.4s ease;
+    border: 1px solid rgba(196, 175, 216, 0.2);
+  }
+
+  .btn-outline:hover {
+    background: rgba(196, 175, 216, 0.07);
+    border-color: rgba(196, 175, 216, 0.45);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 20px rgba(196, 175, 216, 0.12);
+  }
+
+  .section-label {
+    font-family: 'Cinzel', serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: #c4afd8;
+  }
+
+  .section-title {
+    font-family: 'Cinzel', serif;
+    font-weight: 700;
+    line-height: 1.1;
+  }
+
+  .divider-ornament {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: rgba(196, 175, 216, 0.3);
+  }
+
+  .divider-ornament::before,
+  .divider-ornament::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(196, 175, 216, 0.25), transparent);
+  }
+}
+
+.bg-fantasy {
+  background:
+    radial-gradient(ellipse at 15% 40%, rgba(139, 92, 246, 0.12) 0%, transparent 55%),
+    radial-gradient(ellipse at 85% 20%, rgba(232, 121, 160, 0.08) 0%, transparent 50%),
+    radial-gradient(ellipse at 50% 85%, rgba(45, 27, 78, 0.4) 0%, transparent 55%),
+    #09070f;
+}
+
+::selection {
+  background: rgba(139, 92, 246, 0.3);
+  color: #f0e8f0;
+}
